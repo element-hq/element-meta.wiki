@@ -1,0 +1,7 @@
+Welcome to the Element wiki! This area is home to processes shared between the [wed, desktop](https://github.com/vector-im/element-web), [Android](https://github.com/vector-im/element-android) and [iOS](https://github.com/vector-im/element-ios) Element apps.
+
+## Issue triage
+
+* [Issue labelling](/vector-im/element-meta/wiki/Issue-labelling)
+* Element web team's [triage process](/vector-im/element-meta/wiki/triage-process)
+* [Comment templates](/vector-im/element-meta/wiki/comment-templates)
