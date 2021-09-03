@@ -4,7 +4,9 @@ Here are some comment templates that you may wish to [add to your saved replies]
 ```
 Thank you for your report.
 
-It seems you're not the only one to have come across this bug, as it's been reported previously - see #???. I'm going to close this issue now so we can focus on #???. Please watch, vote or comment on #??? if there is any additional information you can provide.
+It seems you're not the only one to have come across this bug, as it's been reported previously. I'm going to close this issue now so we can focus on the older issue. Please watch, vote or comment on that issue if there is any additional information you can provide.
+
+Duplicate of #???
 ```
 
 #### Fill template
