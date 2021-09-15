@@ -25,8 +25,8 @@ We strive to completely cover all applicable issues with these core labels:
 
 3. __Occurrence__ — All issues labelled `T-Defect` are also assigned a prevalence:
    * __O-Frequent:__ Affects or can be seen by most users regularly or impacts most users' first experience ([web/desktop](https://github.com/vector-im/element-web/labels/O-Frequent))
-   * __O-Occasional:__ Affects or can be seen by some users regularly or most users rarely ([web/desktop](https://github.com/vector-im/element-web/labels/O-Intermediate))
-   * __O-Uncommon:__ Most users are unlikely to come across this or unexpected workflow ([web/desktop](https://github.com/vector-im/element-web/labels/O-Low))
+   * __O-Occasional:__ Affects or can be seen by some users regularly or most users rarely ([web/desktop](https://github.com/vector-im/element-web/labels/O-Occasional))
+   * __O-Uncommon:__ Most users are unlikely to come across this or unexpected workflow ([web/desktop](https://github.com/vector-im/element-web/labels/O-Uncommon))
  
    This label may also be used for other types of issues.
 
