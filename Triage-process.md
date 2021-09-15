@@ -25,7 +25,7 @@ The issue wrangler will:
 * Priority issues will be moved to the backlog for the relevant team. These are defects labelled with:
   * A11y and S-Critical - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AA11y)
   * S‑Critical and O-Frequent - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Frequent)
-  * S‑Critical and O-Intermediate - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Intermediate+)
+  * S‑Critical and O-Occasional - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Occasional+)
   * S‑Major and O-Frequent - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Major+label%3AO-Frequent+)
   * Defects with other labels which have been agreed by the team as being high priority
   * Issues which do not fulfil the criteria for priority focus should not be added to the Web App Team's board
@@ -37,7 +37,7 @@ Issue priority is made up of a number of criteria such as risk, cost, impact, oc
 
 |                    | Occurrence (score) |   3  |    2   |  1  |
 |--------------------|:------------------:|:----:|:------:|:---:|
-|**Severity (score)**|                    | Frequent | Intermediate | Low |
+|**Severity (score)**|                    | Frequent | Occasional | Uncommon |
 |        **4**       |      Critical      |  12  |    8   |  4  |
 |        **3**       |        Major       |   9  |    6   |  3  |
 |        **2**       |        Minor       |   6  |    4   |  2  |
@@ -47,10 +47,10 @@ Note that scores correspond to the impact of the label. Combinations with a scor
 
 | Labels    | Equivalent priority | What it means |
 | ----------- | ----------- | ----------- |
-| S‑Critical and O-Frequent<br />S‑Critical and O-Intermediate<br />S‑Major and O-Frequent | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
-| S‑Critical and O-Low<br />S‑Major and O-Intermediate<br />S‑Minor and O-Frequent     | P2        | When all the highest priority issues are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
-| S‑Major and O‑Low<br />S‑Minor and O-Intermediate<br />S‑Tolerable and O-Frequent    | P3        | These issues are wishful thinking for now. We hope to get to them one day, but they are low priority. There are likely to be some good new contributor issues in here. |
-| S‑Minor and O‑Low<br />S‑Tolerable&nbsp;and&nbsp;O‑Intermediate<br />S‑Minor and O‑Low     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.|
+| S‑Critical and O-Frequent<br />S‑Critical and O-Occasional<br />S‑Major and O-Frequent | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
+| S‑Critical and O-Uncommon<br />S‑Major and O-Occasional<br />S‑Minor and O-Frequent     | P2        | When all the highest priority issues are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
+| S‑Major and O‑Uncommon<br />S‑Minor and O-Occasional<br />S‑Tolerable and O-Frequent    | P3        | These issues are wishful thinking for now. We hope to get to them one day, but they are low priority. There are likely to be some good new contributor issues in here. |
+| S‑Minor and O‑Uncommon<br />S‑Tolerable&nbsp;and&nbsp;O‑Occasional<br />S‑Minor and O‑Uncommon     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.|
 
 ## Handling X-Needs-Info
 
