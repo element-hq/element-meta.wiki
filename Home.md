@@ -8,4 +8,4 @@ Welcome to the Element wiki! This area is home to processes shared between the [
 
 ## Community testing initiative
 
-* [Overview](/vector-im/element-meta/wiki/community-testing)
+* [How to join the testing sessions](/vector-im/element-meta/wiki/community-testing)
