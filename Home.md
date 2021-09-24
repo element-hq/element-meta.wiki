@@ -6,6 +6,6 @@ Welcome to the Element wiki! This area is home to processes shared between the [
 * Element web team's [triage process](/vector-im/element-meta/wiki/triage-process)
 * [Comment templates](/vector-im/element-meta/wiki/comment-templates)
 
-## Community testing initiative (coming soon!)
+## Community testing initiative
 
 * [Overview](/vector-im/element-meta/wiki/community-testing)
