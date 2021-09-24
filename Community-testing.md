@@ -2,8 +2,9 @@
 
 Element is released every two weeks to bring all the latest features to our users. The release is normally made on a Monday and the release candidate (RC) is available for testing from the previous Tuesday (that’s almost a week to test!). RCs are deployed to [https://staging.element.io](https://staging.element.io), where they can be tried and tested by everyone.
 
-Testing can feel overwhelming when doing it for the first time: where should I start? What should I test? Do I need to test what others already tested? We have set-up [a Matrix room for community testing of Element](https://matrix.to/#/#element-community-testing:matrix.org), and bi-weekly testing session to do it together. Note that you can participate in QA without joining the call!
+Testing can feel overwhelming when doing it for the first time: where should I start? What should I test? Do I need to test what others already tested? We have set-up [a Matrix room for community testing of Element](https://matrix.to/#/#element-community-testing:matrix.org), and bi-weekly testing session to do it together. Note that you can participate in testing without joining the call!
 
+We are currently running the user testing initiative on Web and we hope to expand it to include Android and iOS.
 
 ## Getting Started
 
