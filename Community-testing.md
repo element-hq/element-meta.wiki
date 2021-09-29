@@ -16,7 +16,7 @@ The first thing you need to do is find an empty column and fill in your Matrix I
 
 You can now open the RC for the next Element release **in private browsing mode**: [https://staging.element.io](https://staging.element.io)
 
-### Testing and recording results
+### Test and record results
 
 You’re now ready to test the staging version of Element! To do so, you need to follow the test cases in the lower left frame of the spreadsheet. In our example, the first step is to create an account on Matrix.org. Click on the test case name, and it will bring you to a document with all the steps you need to follow.
 
