@@ -10,9 +10,9 @@ We are currently running the user testing initiative on Web and we hope to expan
 
 ### Join the testing sessions
 
-Join our [Matrix room for community testing of Element](https://matrix.to/#/#element-community-testing:matrix.org) and have a look at the room description. It should contain the link to the spreadsheet we are going to use for this session. Make sure you are on the `Overview` tab of the spreadsheet.
+Join our [Matrix room for community testing of Element](https://matrix.to/#/#element-community-testing:matrix.org) and have a look at the room description. It should contain the link to the spreadsheet we are going to use for this session. You will need to **request edit access to the spreadsheet** in the Matrix room.
 
-The first thing you need to do is find an empty column and fill in your Matrix ID (so we can reach out to you if we have any questions). Below your MXID, please fill in your operating system, browser and browser version. We need this information as many issues are platform specific so it will help us reproduce any issues that you find.
+When you have edit access to the spreadsheet, the first thing you need to do is find an empty column and fill in your Matrix ID (so we can reach out to you if we have any questions). Below your MXID, please fill in your operating system, browser and browser version. We need this information as many issues are platform specific so it will help us reproduce any issues that you find.
 
 You can now open the RC for the next Element release **in private browsing mode**: [https://staging.element.io](https://staging.element.io)
 
