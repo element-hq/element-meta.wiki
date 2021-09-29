@@ -28,15 +28,15 @@ You can now open the staging version of Element Web **in private browsing mode**
 
 You’re now ready to test the staging version of Element! To do so, you need to follow the test cases in the lower left frame of the spreadsheet. In our example, the first step is to create an account on Matrix.org. Click on the test case name, and it will bring you to a document with all the steps you need to follow.
 
-<!-- Image -->
+![Screenshot showing list of test cases and people who are testing with a link preview of one test case](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-test-cases.png)
 
 Before following the steps, head to the `Issues found` tab of the spreadsheet.
 
-<!-- Image -->
+![Screenshot of a section of the spreadsheet showing tabs for the different sheets in the document](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-tabs.png)
 
 You should see the following spreadsheet (with either no value or different ones)
 
-<!-- Image -->
+![Spreadsheet showing list of issues found during testing with details and additional information](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-issue-list.png)
 
 When walking through the steps of the test case, you may notice oddities, unsettling behaviour of the application, unexpected screens, confusing messages, or even failures. If one of these occurs, your first reflex should be to take a screenshot of the anomaly. Then you can fill in the next empty line of the spreadsheet, with the following information column by column:
 
