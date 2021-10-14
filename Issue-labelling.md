@@ -1,10 +1,10 @@
-You can find the full list of project labels [here](https://github.com/vector-im/element-web/labels).
+You can find the full list of project labels here for [web/desktop](https://github.com/vector-im/element-web/labels), [Android](https://github.com/vector-im/element-android/labels) and [iOS](https://github.com/vector-im/element-ios/labels).
 
 We strive to completely cover all applicable issues with these core labels:
 
 1. __Type__ — Every issue is assigned a type:
    * __T-Defect:__
-     Bugs, crashes, hangs, vulnerabilities, or other reported problems ([web/desktop](https://github.com/vector-im/element-web/labels/T-Defect))
+     Bugs, crashes, hangs, vulnerabilities, or other reported problems ([web/desktop](https://github.com/vector-im/element-web/labels/T-Defect), [Android](https://github.com/vector-im/element-android/labels/T-Defect) and [iOS](https://github.com/vector-im/element-ios/labels/T-Defect))
    * __T-Enhancement:__
      New features, changes in functionality, performance boosts, user-facing
      improvements ([web/desktop](https://github.com/vector-im/element-web/labels/T-Enhancement))
