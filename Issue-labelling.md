@@ -32,7 +32,8 @@ We strive to completely cover all applicable issues with these core labels:
 
 4. __Area__ — Most issues are assigned one or several "areas" using one of the
    many `A-` prefixed labels, e.g. `A-Composer` or `A-Spaces`. Each area label
-   maps to a group of features or portion of the UI surface in the app.
+   maps to a group of features or portion of the UI surface in the app. All A-*
+   labels should have a description and the colour should be ```#bfd4f2```.
 
 ### Other common labels
 
