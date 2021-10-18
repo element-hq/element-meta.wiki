@@ -33,7 +33,8 @@ We strive to completely cover all applicable issues with these core labels:
 4. __Area__ — Most issues are assigned one or several "areas" using one of the
    many `A-` prefixed labels, e.g. `A-Composer` or `A-Spaces`. Each area label
    maps to a group of features or portion of the UI surface in the app. All A-*
-   labels should have a description and the colour should be ```#bfd4f2```.
+   labels should have a description and the colour should be ```#bfd4f2``` unless
+   it's a team label.
 
 ### Other common labels
 
@@ -65,7 +66,8 @@ We have a handful of other labels which are added on an as-needed basis, and not
 
 ### Ad hoc labels (`Z-`)
 
-We have reserved the `Z-` prefix for ad hoc labels. Please use `#ededed` colour new `Z-\ labels.
+We have reserved the `Z-` prefix for ad hoc labels. Please use `#ededed` colour
+for new `Z-\ labels unless there is a good reason to use something else.
 
 Any member of the core team is welcome to create labels beginning with `Z-` for
 any purpose, such as tracking personal areas of interest or providing a common
