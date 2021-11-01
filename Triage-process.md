@@ -69,9 +69,13 @@ This part cannot be automated easily so will continue to be done manually for no
 * Revisit issues and close them if they have been open for a long time
 
 ### Issues filed by external contributors
-* Label with X-Needs-Info, comment with “`@<username>` Thank you for opening an issue. Unfortunately there is not enough information there for me to be able to reproduce it. Please update the description with steps/screenshots/video/more details so our developers can have a look at it.” and revisit in a week
-* If no update in a week, try to reproduce and update the description.
-* If you can’t reproduce because you don’t have the right setup, label with X-Cannot-Reproduce, comment with “`@<username>` Unfortunately I cannot reproduce your issue. Please update your issue with more information. If we don’t hear back from you in a week, we will close the issue as we need to be able to reproduce it before we can fix it.” and leave it open for at least another week
+* Label with X-Needs-Info, comment with “`@<username>` Thank you for opening an issue. Unfortunately there is not enough information there for me to be able to reproduce it. Please update the description with steps/screenshots/video/more details so our developers can have a look at it.” or a more appropriate comment
+* [Automation will move the issue to a follow up column if there is no comment for two weeks or to incoming if there is a comment within two weeks]
+* If no update in two weeks, try to reproduce and update the description.
+* If you can’t reproduce because you don’t have the right setup, label with X-Cannot-Reproduce, comment with “`@<username>` Unfortunately I cannot reproduce your issue. Please update your issue with more information. If we don’t hear back from you soon, we may close the issue as we need to be able to reproduce it before we can fix it.”
 * If you can’t reproduce with the right setup (to the best of your knowledge), then tag with  X-Cannot-Reproduce and close with a “Thank you for opening an issue. Unfortunately I wasn’t able to reproduce it. If you keep experiencing this defect, please update your description with steps/screenshots/video/more details and add a comment with `@<your own username>` to let me know that it’s ready to be reopened.”
+* [If the issue is open and still in follow up column, automation will move issue to candidate for closing if there is no comment for two weeks, or to incoming if there is a comment within two weeks]
+* If the issue is blocking on more information, then close it with a “Thank you for opening an issue. Unfortunately I wasn’t able to reproduce it. If you keep experiencing this defect, please update your description with steps/screenshots/video/more details and add a comment with `@<your own username>` to let me know that it’s ready to be reopened.” message.
+* If the issue is not blocking on more information, then move it to triaged column.
 
 See [comment templates for more details](https://github.com/vector-im/element-meta/wiki/comment-templates)
