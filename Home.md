@@ -9,4 +9,5 @@ Welcome to the Element wiki! This area is home to processes shared between the [
 ## Community testing initiative
 
 * [How to get started with community testing](/vector-im/element-meta/wiki/community-testing)
-* [Testing on Web](/vector-im/element-meta/wiki/community-testing-web)
+* [Testing on Web](/vector-im/element-meta/wiki/Testing-Element-on-Web)
+* [Testing on Android](vector-im/element-meta/wiki/Testing-Element-on-Android)
