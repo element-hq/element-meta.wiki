@@ -25,5 +25,5 @@ You will need to **request edit access to the tracking spreadsheet** once the li
 ### Join the testing sessions
 
 You can now follow the instructions in the chat channel during the testing session, or read platform specific pages for more information:
-* [testing Element Web](/vector-im/element-meta/wiki/community-testing-web)
-* [testing Element on Android](/vector-im/element-meta/wiki/community-testing-android)
+* [testing Element Web](/vector-im/element-meta/wiki/Testing-Element-on-Web)
+* [testing Element on Android](vector-im/element-meta/wiki/Testing-Element-on-Android)
