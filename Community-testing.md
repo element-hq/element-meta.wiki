@@ -1,4 +1,4 @@
-# Community testing Element Web
+# Community testing Element
 
 The Element apps are actively developed to bring new features to Android, iOS, web and desktop users. The apps are released every two weeks to bring all the latest fixes and features to users as quickly as possible. The Community Testing Sessions are here to give users an opportunity to be involved in making Element great. We often have special guests who join the testing sessions to tell us about the features that they're working on.
 
@@ -26,4 +26,4 @@ You will need to **request edit access to the tracking spreadsheet** once the li
 
 You can now follow the instructions in the chat channel during the testing session, or read platform specific pages for more information:
 * [testing Element Web](/vector-im/element-meta/wiki/Testing-Element-on-Web)
-* [testing Element on Android](vector-im/element-meta/wiki/Testing-Element-on-Android)
+* [testing Element on Android](/vector-im/element-meta/wiki/Testing-Element-on-Android)
