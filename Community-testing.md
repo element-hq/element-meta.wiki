@@ -13,6 +13,8 @@ Testing can feel overwhelming when doing it for the first time: Where should I s
 
 We coordinate testing in a [Matrix room](https://matrix.to/#/#element-community-testing:matrix.org) - join the room for updates and to take part in the testing session. The room description contains the latest information about upcoming sessions.
 
+### Fill in the consent form
+
 When you're ready to start testing, please fill in [Element Community Testing Consent Form](https://forms.gle/Bks6jm82w2xFUSB79). This form will tell you how we use your data and you can expect from us. You must fill in this form to take part.
 
 
