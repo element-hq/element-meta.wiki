@@ -1,4 +1,4 @@
-Welcome to the Element wiki! This area is home to processes shared between the [web, desktop](https://github.com/vector-im/element-web), [Android](https://github.com/vector-im/element-android) and [iOS](https://github.com/vector-im/element-ios) Element apps.
+Welcome to the Element wiki! This area is home to processes shared between the [web](https://github.com/vector-im/element-web), [desktop](https://github.com/vector-im/element-desktop), [Android](https://github.com/vector-im/element-android) and [iOS](https://github.com/vector-im/element-ios) Element apps.
 
 ## Issue triage
 
