@@ -19,7 +19,7 @@ When walking through the steps of the test case, you may notice oddities, unsett
 
 * Defect is when a feature or interaction is broken, while an Enhancement is when a feature or interaction could be improved.
 * Who found it: if you test alone, list yourself so we can follow up with you for more information; if you test with other people, you can list them as well if that is useful.
-* Which test cases you were following: copy and paste the name of the test case you were following. It must be one of the tests listed on the `Overview` tab unless you have gone off script.
+* Which test cases you were following: copy and paste the name of the test case you were following. It must be one of the tests listed on the `Overview` tab unless you have gone off-script.
 * Description: a short description of what happened.
 * Issue already exists: have a quick search through [existing issues](https://github.com/vector-im/element-android/issues) to see if it’s been filed before.
 * How does it affect you: write a sentence or two to explain why this issue is a problem for you.
