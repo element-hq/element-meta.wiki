@@ -15,14 +15,14 @@ We coordinate testing in a [Matrix room](https://matrix.to/#/#element-community-
 
 ### Fill in the consent form
 
-When you're ready to start testing, please fill in [Element Community Testing Consent Form](https://forms.gle/Bks6jm82w2xFUSB79). This form will tell you how we use your data and you can expect from us. You must fill in this form to take part.
+When you're ready to start testing, please fill in the [Element Community Testing Consent Form](https://forms.gle/Bks6jm82w2xFUSB79). This form will tell you how we use your data and what you can expect from us. You must fill in this form to take part.
 
 
 ### Set yourself up to start using the spreadsheet
 
-We use Google docs to record test results. If you would prefer to use an offline document (ODS or another format), please raise this in the Element Community Testing room as early as possible. 
+We use Google Docs to record test results. If you would prefer to use an offline document (ODS or another format), please raise this in the Element Community Testing room as early as possible.
 
-You will need to **request edit access to the tracking spreadsheet** once the link is posted in the chat room. There is a new spreadsheet for every session. When you have access to the spreadsheet, add yourself to a new column and fill in your Matrix ID so we can reach out to you if we have any questions. Below the MXID, please fill in your system information. We need these details as many issues are platform specific so it will help us reproduce any issues that you find.
+You will need to **request edit access to the tracking spreadsheet** once the link is posted in the chat room. There is a new spreadsheet for every session. When you have access to the spreadsheet, add yourself to a new column and fill in your MXID (Matrix ID) so we can reach out to you if we have any questions. Below the MXID, please fill in your system information. We need these details as many issues are platform specific so it will help us reproduce any issues that you find.
 
 ### Join the testing sessions
 
