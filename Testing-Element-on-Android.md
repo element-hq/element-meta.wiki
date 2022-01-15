@@ -9,11 +9,11 @@ Please mark test cases as "done" in your column in the spreadsheet by filling th
 
 If you find any issues, head to the `Issues found` tab of the spreadsheet:
 
-![Screenshot of a section of the spreadsheet showing tabs for the different sheets in the document](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-tabs.png)
+![Screenshot of a section of the spreadsheet showing tabs for the different sheets in the document](https://github.com/vector-im/element-meta/blob/develop/wiki-images/testing-tabs.png)
 
 You should see a sheet which looks like this:
 
-![Spreadsheet showing list of issues found during testing with details and additional information](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-issue-list.png)
+![Spreadsheet showing list of issues found during testing with details and additional information](https://github.com/vector-im/element-meta/blob/develop/wiki-images/testing-issue-list.png)
 
 When walking through the steps of the test case, you may notice oddities, unsettling behaviour of the application, unexpected screens, confusing messages, or even failures. If one of these occurs, please check if the defect has already been recorded in the spreadsheet, and if not, take a screenshot or a screen recording of the issue. When you're ready to make a note of the problem, fill in a new line in the sheet:
 
