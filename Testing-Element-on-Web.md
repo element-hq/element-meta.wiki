@@ -6,17 +6,17 @@ Open the RC for the next Element release **in private browsing mode**: [https://
 
 You’re now ready to test the staging version of Element! To do so, you need to follow the test cases in the lower left frame of the spreadsheet. In our example, the first step is to create an account on Matrix.org. Click on the test case name, and it will bring you to a document with all the steps you need to follow.
 
-![Screenshot showing list of test cases and people who are testing with a link preview of one test case](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-test-cases.png)
+![Screenshot showing list of test cases and people who are testing with a link preview of one test case](https://github.com/vector-im/element-meta/blob/develop/wiki-images/testing-test-cases.png)
 
 Please mark test cases as "done" in your column in the spreadsheet by filling them with a green colour for pass or red for fail. You can also use orange if there is something which needs attention.
 
 If you find any issues, head to the `Issues found` tab of the spreadsheet:
 
-![Screenshot of a section of the spreadsheet showing tabs for the different sheets in the document](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-tabs.png)
+![Screenshot of a section of the spreadsheet showing tabs for the different sheets in the document](https://github.com/vector-im/element-meta/blob/develop/wiki-images/testing-tabs.png)
 
 You should see a sheet which looks like this:
 
-![Spreadsheet showing list of issues found during testing with details and additional information](https://github.com/vector-im/element-meta/blob/main/wiki-images/testing-issue-list.png)
+![Spreadsheet showing list of issues found during testing with details and additional information](https://github.com/vector-im/element-meta/blob/develop/wiki-images/testing-issue-list.png)
 
 When walking through the steps of the test case, you may notice oddities, unsettling behaviour of the application, unexpected screens, confusing messages, or even failures. If one of these occurs, please check if the defect has already been recorded in the spreadsheet, and if not, take a screenshot or a screen recording of the issue. When you're ready to make a note of the problem, fill in a new line in the sheet:
 
