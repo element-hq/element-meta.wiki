@@ -8,7 +8,7 @@ There are hurtful terms we should avoid using to ensure we're a safe and inclusi
 |---|---|
 | blacklist |  blocklist | 
 | whitelist | allowlist |
-| master | main |
+| Master | main |
 | MD (Man Day) | FTE Day (Full-time Employee Day) |
 | Slave | Replica or Secondary (depends on context) |
 
