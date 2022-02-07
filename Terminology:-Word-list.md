@@ -1,6 +1,8 @@
 **This Wiki page is evolving.** 
 
-Words matter; There are hurtful terms we should avoid using to ensure we're a safe and inclusive company and product. 
+Words matter.
+
+There are hurtful terms we should avoid using to ensure we're a safe and inclusive company and product. 
 
 | From | To | 
 |---|---|
