@@ -4,7 +4,8 @@ Words matter; There are hurtful terms we should avoid using to ensure we're a sa
 
 | From | To | 
 |---|---|
-| blacklist / whitelist | blocklist / allowlist |
+| blacklist |  blocklist | 
+| whitelist | allowlist |
 | master | main |
 
 _If something is missing from this list, please raise an issue and use the labels Z-Terminology & X-Needs-Product._
