@@ -9,5 +9,6 @@ There are hurtful terms we should avoid using to ensure we're a safe and inclusi
 | blacklist |  blocklist | 
 | whitelist | allowlist |
 | master | main |
+| MD (Man Day) | FTE Day (Full-time Employee Day) |
 
 _If something is missing from this list, please raise an issue and use the labels Z-Terminology & X-Needs-Product._
