@@ -6,7 +6,8 @@ There are hurtful terms we should avoid using to ensure we're a safe and inclusi
 
 | From | Alternatives | 
 |---|---|
-| Blacklist |  Blocklist | 
+| Blacklist |  Blocklist |
+| He/Him <br> She/ Her | They/ Them. Use Gender neutral terms always. | 
 | Master | Main (repositories), Primary (databases) |
 | MD (Man Day) | FTE Day (Full-time Employee Day) |
 | Slave | Replica or Secondary (databases/hosts) |
