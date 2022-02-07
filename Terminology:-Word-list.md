@@ -4,12 +4,12 @@
 
 There are hurtful terms we should avoid using to ensure we're a safe and inclusive company and product. 
 
-| From | To | 
+| From | Alternatives | 
 |---|---|
-| blacklist |  blocklist | 
-| whitelist | allowlist |
-| Master | main |
+| Blacklist |  Blocklist | 
+| Master | Main (repositories), Primary (databases) |
 | MD (Man Day) | FTE Day (Full-time Employee Day) |
-| Slave | Replica or Secondary (depends on context) |
+| Slave | Replica or Secondary (databases/hosts) |
+| Whitelist | Allowlist |
 
 _If something is missing from this list, please raise an issue and use the labels Z-Terminology & X-Needs-Product._
