@@ -7,7 +7,7 @@ There are hurtful terms we should avoid using to ensure we're a safe and inclusi
 | From | Alternatives | 
 |---|---|
 | Blacklist |  Blocklist |
-| He/Him <br> She/ Her | They/ Them. <br> Aim to be gender neutral unless you're sure of someone's pronouns. When writing use cases use they/them.|
+| He/Him <br> She/ Her | They/ Them. <br> Aim to be gender neutral unless you're sure of someone's pronouns. When writing use cases, use they/them.|
 | Master | Main (repositories), Primary (databases) |
 | MD (Man Day) | FTE Day (Full-time Employee Day) |
 | Slave | Replica or Secondary (databases/hosts) |
