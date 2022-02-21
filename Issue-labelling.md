@@ -80,3 +80,7 @@ When you add any labels for features in labs, you need to update the automation 
 * Web: [labelling](https://github.com/vector-im/element-web/blob/develop/.github/workflows/triage-labelled.yml#L12-L21) and [unlabelling](https://github.com/vector-im/element-web/blob/develop/.github/workflows/triage-unlabelled.yml#L41-L51)
 * Android: [labelling](https://github.com/vector-im/element-android/blob/develop/.github/workflows/triage-labelled.yml#L12-L21) and [unlabelling](https://github.com/vector-im/element-android/blob/develop/.github/workflows/triage-unlabelled.yml#L42-L52)
 * iOS: [labelling](https://github.com/vector-im/element-ios/blob/develop/.github/workflows/triage-move-labelled.yml#L12-L21) and [unlabelling](https://github.com/vector-im/element-ios/blob/develop/.github/workflows/triage-move-unlabelled.yml#L41-L51)
+
+### Team labels
+
+Teams at Element can chose have their own labels to assist with automation and traige. These should be in the format `Team: <name of team>` and should match that team's colours.
