@@ -29,7 +29,7 @@ For contributors who have prior contributions to Element, any triager may assign
 
 ## Template response to new contributors
 ```
-Thank you for your interest in this issue. We will normally not assign the issue to an external contributor until they have provided at least a draft PR which is taking the right direction. For further details, see our [guidance on assigning issues](https://github.com/vector-im/element-meta/wiki/Guidance-on-assigning-issues) which we are following.
+Thank you for your interest in this issue. We will normally not assign the issue to an external contributor until they have provided at least a draft PR which is taking the right direction. For further details, see our [guidance on assigning issues](https://github.com/vector-im/element-meta/wiki/Guidance-on-assigning-issues).
 
-If you have any technical questions about this issue, please ask for help in [#element-dev:matrix.org](https://matrix.to/#/#element-dev:matrix.org)
+If you have any technical questions about this issue, you can ask for help in [#element-dev:matrix.org](https://matrix.to/#/#element-dev:matrix.org)
 ```
