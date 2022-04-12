@@ -23,7 +23,7 @@ If the contributor is new, they can comment that they are interested in working 
 
 If any element developer would like to assist an external contributor, they can do so at their own discretion.
 
-The above guidance will apply to Outreachy candidates, GSoC candidates and Hacktoberfest contributors.
+The above guidance will apply to anyone not on the Element team, including Outreachy candidates, GSoC candidates and Hacktoberfest contributors.
 
 For contributors who have prior contributions to Element, any triager may assign the issue to the external contributor at their discretion.
 
