@@ -4,7 +4,7 @@ Welcome to the Element wiki! This area is home to processes shared between the [
 
 * [Issue labelling](/vector-im/element-meta/wiki/Issue-labelling)
 * Element web team's [triage process](/vector-im/element-meta/wiki/triage-process)
-* [Assigning issues](/vector-im/element-meta/wiki/Issue-assignment)
+* [Assigning issues](/vector-im/element-meta/wiki/Guidance-on-assigning-issues)
 * [Comment templates](/vector-im/element-meta/wiki/comment-templates)
 
 ## Community testing initiative
