@@ -7,7 +7,7 @@
 
 ## Who is this guidance for?
 
-This guidance is for the web team triagers.
+This guidance is for the app team triagers.
 
 External contributors and internship candidates may find this document helpful to set expectations.
 
