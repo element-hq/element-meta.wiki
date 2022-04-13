@@ -45,11 +45,10 @@ During the session, we’ll want to keep an eye out for any issues that have bee
 ## Checklist
 - [ ] first-timers need to fill out the consent form
 - [ ] test cases need to be prepared
-- [ ] pick a time outside of working hours
+- [ ] pick a timeslot (usually Thursday morning to Friday afternoon)
 - [ ] add an event to FYI calendar
 - [ ] publicise (marketing)
 - [ ] make sure we have the latest build
 - [ ] change the topic of Element Community Testing room
 - [ ] announce the session in the room
-- [ ] share the call link
 - [ ] triage issues while the session is running
