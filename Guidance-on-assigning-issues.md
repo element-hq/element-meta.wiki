@@ -1,6 +1,6 @@
 <table>
 <tr>
-   <td>⚠️ This wiki page is a work in progress. It is being trialled on the web app team.
+   <td>⚠️ This process is being trialled on the web app team only at this time.
    </td>
   </tr>
 </table>
