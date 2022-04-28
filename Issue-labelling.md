@@ -83,4 +83,4 @@ When you add any labels for features in labs, you need to update the automation 
 
 ### Team labels
 
-Teams at Element can chose have their own labels to assist with automation and traige. These should be in the format `Team: <name of team>` and should match that team's colours.
+Teams at Element can chose have their own labels to assist with automation and triage. These should be in the format `Team: <name of team>` and should match that team's colours.
