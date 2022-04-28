@@ -67,7 +67,7 @@ We have a handful of other labels which are added on an as-needed basis, and not
 ### Ad hoc labels (`Z-`)
 
 We have reserved the `Z-` prefix for ad hoc labels. Please use `#ededed` colour
-for new `Z-\ labels unless there is a good reason to use something else.
+for new `Z-` labels unless there is a good reason to use something else.
 
 Any member of the core team is welcome to create labels beginning with `Z-` for
 any purpose, such as tracking personal areas of interest or providing a common
