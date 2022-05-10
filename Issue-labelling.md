@@ -74,6 +74,24 @@ any purpose, such as tracking personal areas of interest or providing a common
 way to label cross-repo initiatives. The prefix avoids interference with the
 project's main labels.
 
+### `Help Wanted` and `good first issue`
+
+`Help Wanted` issues must be ready to develop. This means that 
+- Product decision is made and clearly stated
+- Design decision is made and designs are attached if needed (note that external people may not have access to Figma)
+- This issue does not have any of the following labels:
+  - `X-Blocked`
+  - `X-Needs-Design`
+  - `X-Needs-Info`
+  - `X-Needs-Product`
+  - `X-Won't-Fix`
+- This issue is suitable for someone who is a competent coder but may not be familiar Element.
+- If there are a number of technical approaches that could be taken, it is clear which approach we would expect.
+
+`good first issue` must fulfil all the requirements for `Help Wanted` and:
+- Be suitable for someone who is new to coding
+- Have the `Help Wanted` label
+
 ### Labs labels
 
 When you add any labels for features in labs, you need to update the automation for those:
