@@ -102,3 +102,7 @@ When you add any labels for features in labs, you need to update the automation 
 ### Team labels
 
 Teams at Element can chose have their own labels to assist with automation and triage. These should be in the format `Team: <name of team>` and should match that team's colours.
+
+### Exceptions
+
+You will see that some labels, such as `A11y`, `Security` and `Sponsored` do not fit with any of the labels above. Use them when their definitions are fulfilled by the issue. We will not rename these labels for now to ensure that they have high visibility.
