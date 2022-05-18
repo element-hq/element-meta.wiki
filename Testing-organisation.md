@@ -31,7 +31,7 @@ Finally, we should add an event to the company's internal FYI calendar to let pe
 ## Going into the session
 Before the session begins, we need to make sure that our testing sheet has a link to the actual build we’re testing.
 
-Whenever a new external user requests access to the testing sheet, we need to check that they’ve filled out the [consent form](https://docs.google.com/forms/d/1yb18LBQHAf-MdIK_EjdikjBCVXukLCkur2_hyclSvcQ/edit). We need to have their consent to store their username and test results to comply with GDPR requirements.
+Whenever a new external user requests access to the testing sheet, we need to check that they’ve filled out the [consent form](https://docs.google.com/forms/d/1TLf7hsJI8WeKi8wPR2vox_pZbi-qoJH-asGXXLFFE2Q/edit). We need to have their consent to store their username and test results to comply with GDPR requirements.
 
 When it’s time to start the session, we can quote the previous message we’ve sent to the Element Community Testing room and announce the beginning of the session.
 
