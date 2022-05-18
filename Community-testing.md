@@ -15,7 +15,7 @@ We coordinate testing in a [Matrix room](https://matrix.to/#/#element-community-
 
 ### Fill in the consent form
 
-When you're ready to start testing, please fill in the [Element Community Testing Consent Form](https://forms.gle/Bks6jm82w2xFUSB79). This form will tell you how we use your data and what you can expect from us. You must fill in this form to take part.
+When you're ready to start testing, please fill in the [Element Community Testing Consent Form](https://forms.gle/khLcWk42moBGtW3f7). This form will tell you how we use your data and what you can expect from us. You must fill in this form to take part.
 
 
 ### Set yourself up to start using the spreadsheet
