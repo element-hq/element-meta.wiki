@@ -94,6 +94,7 @@ Avoid direct messaging individual assignees or stakeholders with requests to bum
   * We’re dogfooding the role currently. Once we’re confident in what works, we’ll formalise it in further docs.
 * What’s next?
   * Once we’re confident in these processes, we’ll add more guidelines when authoring reviews in GitHub.
+  * Automating workflows to help manage design & product review.
   * Once the review backlog is healthier, we’ll explore how to get ahead of product & design thinking in open issues.
     * Considering moving enhancements, suggestions and ideas from GitHub issues to GitHub discussions.
     * Considering grooming ideas with functional & UI specs, labelled with ‘help wanted’.
