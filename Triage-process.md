@@ -1,26 +1,26 @@
 Element apps have active user engagement which leads to many new issues (defects and enhancement requests) every week. We want to have a structure for triage which ensures new issues are labelled correctly and are actively processed. Our secondary, longer term, goal is to reduce the issue backlog for all platforms.
 
 ## Responsibility
-The issue wrangler role rotates between developers on the app team every week. The responsibility of the issue wrangler is to:
+The issue wrangler role rotates between developers on the app team every week. There may be one or more issue wrangler, depending on the team process. The responsibility of the issue wrangler is to:
 * Do initial assessment on incoming issues
-* Redirect issues to appropriate teams if needed
+* Redirect issues to appropriate teams if needed (this can be with labels or raising them directly)
 * Re-triage based on corporate priorities as indicated by management
 * Pick out highest priority issues and work on them for the allocated time every week
 
-The Web App team uses an [Issue triage board](https://github.com/vector-im/element-web/projects/27) to manage incoming issues.
+The [web team](https://github.com/vector-im/element-web/projects/27), [iOS team](https://github.com/vector-im/element-ios/projects/12) and [Android team](https://github.com/vector-im/element-android/projects/4) use triage boards to manage incoming issues.
 
 ## Initial assessment
 The issue wrangler will:
 *  Label new issues with:
   * One T-* label (usually T-enhancement or T-Defect)
   * One O-* label and the reasoning for it unless explicitly clear from previous comments
-  * One S-* label for issues labelled T-Defect and the reasoning for it unless explicitly clear from previous comments
-  * X-* and A-* labels as needed
+  * One S-* label for issues labelled T-Defect (optionally also for any other type of issue) and the reasoning for it unless explicitly clear from previous comments
+  * X-*, A-* and any other labels as needed
 * Request more information as needed on new issues
 * Update new issue description and titles as needed to be useful
-* Review any issues wrangled by community members since their last review
+* Review any issues processed by anyone else (e.g. the team member who filed the issue)
 * Review any issues updated with more information
-* Check for duplicates and close the new issue, mentioning the duplicate issue so progress can be tracked in the original issue.  Older issue should only be closed in preference to newer issue if the newer issue has more detail and relevant discussion.
+* [Check for duplicates and close the new issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/marking-issues-or-pull-requests-as-a-duplicate), mentioning the duplicate issue so progress can be tracked in the original issue.  Older issue should only be closed in preference to newer issue if the newer issue has more detail and relevant discussion.
 * Refer issues to Engineering and Product Managers if priority is uncertain post-triage
 * Priority issues will be moved to the backlog for the relevant team. These are defects labelled with:
   * A11y and S-Critical - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AA11y)
@@ -43,7 +43,7 @@ Issue priority is made up of a number of criteria such as risk, cost, impact, oc
 |        **2**       |        Minor       |   6  |    4   |  2  |
 |        **1**       |      Tolerable     |   3  |    2   |  1  |
 
-Note that scores correspond to the impact of the label. Combinations with a score of 8-12 will be prioritised for picking up by the team in the first instance because they are the most visible with the severest effect on the users. These defects will be added to the “P1” column for developers to pick out as needed.
+Note that scores correspond to the impact of the label. Combinations with a score of 8-12 will be prioritised for picking up by the team in the first instance because they are the most visible with the severest effect on the users.
 
 | Labels    | Equivalent priority | What it means |
 | ----------- | ----------- | ----------- |
