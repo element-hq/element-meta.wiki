@@ -1,10 +1,13 @@
 Element apps have active user engagement which leads to many new issues (defects and enhancement requests) every week. We want to have a structure for triage which ensures new issues are labelled correctly and are actively processed. Our secondary, longer term, goal is to reduce the issue backlog for all platforms.
 
+This triage process is currently used by the web, iOS, Android and product teams at Element.
+
 ## Responsibility
 The issue wrangler role rotates between developers on the app team every week. There may be one or more issue wrangler, depending on the team process. The responsibility of the issue wrangler is to:
 * Do initial assessment on incoming issues
 * Redirect issues to appropriate teams if needed (this can be with labels or raising them directly)
 * Re-triage based on corporate priorities as indicated by management
+* Move issues to correct repositories if needed
 * Pick out highest priority issues and work on them for the allocated time every week
 
 The [web team](https://github.com/vector-im/element-web/projects/27), [iOS team](https://github.com/vector-im/element-ios/projects/12) and [Android team](https://github.com/vector-im/element-android/projects/4) use triage boards to manage incoming issues.
@@ -79,3 +82,17 @@ This part cannot be automated easily so will continue to be done manually for no
 * If the issue is not blocking on more information, then move it to triaged column.
 
 See [comment templates for more details](https://github.com/vector-im/element-meta/wiki/comment-templates)
+
+## Where do issues belong? (draft)
+
+As a general rule,
+* Platform specific defects and feature requests should live in the platform issue tracker ([Android](https://github.com/vector-im/element-android/issues/), [iOS](https://github.com/vector-im/element-ios/issues/) and [web](https://github.com/vector-im/element-web/issues/))
+* Cross-platform defects should live in element-meta
+* Cross-platform feature requests which don't require product input or discussion should live in [element-meta issues](https://github.com/vector-im/element-meta/issues/)
+* Cross-platform features and requests which require product input or discussion should live in [element-meta discussions](https://github.com/vector-im/element-meta/discussions)
+
+If you are triaging platform defects,
+* If the defect is a valid platform bug, leave it in the platform tracker and consider opening an epic in element-meta to track it cross-platform
+* If the defect mentions a bug in another platform, advise the author to file an issue in that platform or open the issue yourself if you can reproduce it
+* If the defect is blocked by a fix in another repository, keep the issue as a tracker issue in the platform issue tracker, label it with `X-Blocked` and link to the blocker issue.
+Bug or enhancement request in a specific platform, depends on fix in another repo -> tracker issue in platform bug tracker which references blocker, labelled X-Blocked
