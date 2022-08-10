@@ -96,3 +96,22 @@ If you are triaging platform defects,
 * If the defect mentions a bug in another platform, advise the author to file an issue in that platform or open the issue yourself if you can reproduce it
 * If the defect is blocked by a fix in another repository, keep the issue as a tracker issue in the platform issue tracker, label it with `X-Blocked` and link to the blocker issue.
 Bug or enhancement request in a specific platform, depends on fix in another repo -> tracker issue in platform bug tracker which references blocker, labelled X-Blocked
+
+## Triaging enhancements (draft)
+
+*Developing...*
+
+Issues suggesting new or changed functionality are triaged as enhancements, mirroring our [[review process](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements)](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements). When suggesting an enhancement, it's important to remember:
+
+1. **Enhancements are just ideas:** Issue trackers are a great place to file issues and foster discussion, but ideas usually come with non-obvious tradeoffs which may need to be considered when making changes. 
+2. **As contributors, we aren't our users:** Even though we all use Element, anyone engaging with online issue trackers is both blessed and cursed with technical and domain knowledge. We need to consider our own biases and individual subjectivities.
+3. **We are constantly aiming to reduce debt:** As a product with a rich technical legacy, we have a lot of debt in both usability and product thinking. We triage enhancements with a view to be net reducing debt.
+
+As we have thousands of open issues and hundreds of open enhancements, we're experimenting with triaging and prioritising based on confidence in things like:
+
+- **Impact:** Is the core problem important enough to be solved? Does the proposed enhancement solve it?
+- **Reach:** Is the enhancement universally useful? Does it avoid individual subjectivity?
+- **Alternatives:** Can the same goal be achieved through an acceptable or existing alternative?
+- **Viability & feasibility:** Is it aligned with our long term goals? Is this something we'd be happy to support and carry forward?
+
+We're currently experimenting with using `z-confidence-low`, `z-confidence-medium` & `z-confidence-high` labels to better organise open enhancements and suggestions.
