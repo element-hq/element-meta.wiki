@@ -83,7 +83,7 @@ This part cannot be automated easily so will continue to be done manually for no
 
 See [comment templates for more details](https://github.com/vector-im/element-meta/wiki/comment-templates)
 
-## Where do issues belong? (draft)
+## Where do issues belong?
 
 As a general rule,
 * Platform specific defects and feature requests should live in the platform issue tracker ([Android](https://github.com/vector-im/element-android/issues/), [iOS](https://github.com/vector-im/element-ios/issues/) and [web](https://github.com/vector-im/element-web/issues/))
