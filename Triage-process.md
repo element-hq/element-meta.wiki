@@ -101,7 +101,7 @@ Bug or enhancement request in a specific platform, depends on fix in another rep
 
 *Developing...*
 
-Issues suggesting new or changed functionality are triaged as enhancements, mirroring our [[review process](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements)](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements). When suggesting an enhancement, it's important to remember:
+Issues suggesting new or changed functionality are triaged as enhancements, mirroring our [review process](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements). When suggesting an enhancement, it's important to remember:
 
 1. **Enhancements are just ideas:** Issue trackers are a great place to file issues and foster discussion, but ideas usually come with non-obvious tradeoffs which may need to be considered when making changes. 
 2. **As contributors, we aren't our users:** Even though we all use Element, anyone engaging with online issue trackers is both blessed and cursed with technical and domain knowledge. We need to consider our own biases and individual subjectivities.
