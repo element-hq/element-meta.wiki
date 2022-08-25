@@ -28,6 +28,11 @@ I am going to close this issue as it has been resolved in a more recent version 
 @<username> Thank you for opening an issue. Unfortunately there is not enough information there for me to be able to reproduce it. Please update the description with steps/screenshots/video/more details so our developers can have a look at it.
 ```
 
+#### X-Needs-Info closing
+```
+Hi, I'm going to close this issue for now as there is not enough info here for us to be able to action it. Please feel welcome to reopen or ask me to reopen the issue if you update the description with steps/screenshots/video/more details so our developers can have a look at it.
+```
+
 #### X-Cannot-Reproduce label is added
 ```
 @<username> Unfortunately I cannot reproduce your issue. Please update your issue with more information. If we don’t hear back from you in a week, we will close the issue as we need to be able to reproduce it before we can fix it.
