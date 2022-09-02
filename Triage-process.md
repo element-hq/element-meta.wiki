@@ -101,7 +101,7 @@ Bug or enhancement request in a specific platform, depends on fix in another rep
 
 *Developing...*
 
-Issues suggesting new or changed functionality are triaged as enhancements, mirroring our [review process](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements). When suggesting an enhancement, it's important to remember:
+Issues suggesting improvements to existing functionality are triaged as enhancements, mirroring our [review process](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements). When suggesting an enhancement, it's important to remember:
 
 1. **Enhancements are just ideas:** Issue trackers are a great place to file issues and foster discussion, but ideas usually come with non-obvious tradeoffs which may need to be considered when making changes. 
 2. **As contributors, we aren't our users:** Even though we all use Element, anyone engaging with online issue trackers is both blessed and cursed with technical and domain knowledge. We need to consider our own biases and individual subjectivities.
@@ -115,3 +115,11 @@ As we have thousands of open issues and hundreds of open enhancements, we're exp
 - **Viability & feasibility:** Is it aligned with our long term goals? Is this something we'd be happy to support and carry forward?
 
 We're currently experimenting with using `z-confidence-low`, `z-confidence-medium` & `z-confidence-high` labels to better organise open enhancements and suggestions.
+
+## Triaging features (draft)
+
+Features are new functionality that currently doesn't exist in the apps. We collect feature ideas in [Discussions, in element-meta](https://github.com/vector-im/element-meta/discussions/categories/ideas).
+
+Features are normally cross-platform.
+
+When we see a feature request filed against a platform, our triagers will move it to element-meta, and then into Discussions.
