@@ -4,7 +4,7 @@ Welcome to the Element wiki! This area is home to processes shared between the [
 
 * [Issue labelling](/vector-im/element-meta/wiki/Issue-labelling)
 * Element platform teams' [triage process](/vector-im/element-meta/wiki/triage-process)
-* [`X-Needs-Design` process](/vector-im/element-meta/wiki/triage-process) (draft)
+* [`X-Needs-Design` process](/vector-im/element-meta/wiki/X-Needs-Design-process) (draft)
 * [Assigning issues](/vector-im/element-meta/wiki/Guidance-on-assigning-issues)
 * [Comment templates](/vector-im/element-meta/wiki/comment-templates)
 
