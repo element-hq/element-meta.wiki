@@ -25,6 +25,7 @@ The issue wrangler will:
 * Review any issues updated with more information
 * [Check for duplicates and close the new issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/marking-issues-or-pull-requests-as-a-duplicate), mentioning the duplicate issue so progress can be tracked in the original issue.  Older issue should only be closed in preference to newer issue if the newer issue has more detail and relevant discussion.
 * Refer issues to Engineering and Product Managers if priority is uncertain post-triage
+* Raise regressions with the relevant team immediately
 * Priority issues will be moved to the backlog for the relevant team. These are defects labelled with:
   * A11y and S-Critical - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AA11y)
   * S‑Critical and O-Frequent - [web/desktop](https://github.com/vector-im/element-web/issues?q=is%3Aissue+is%3Aopen+label%3AS-Critical+label%3AO-Frequent)
