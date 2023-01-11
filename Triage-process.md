@@ -15,7 +15,7 @@ The [web team](https://github.com/vector-im/element-web/projects/27), [iOS team]
 ## Initial assessment
 The issue wrangler will:
 *  Label new issues with:
-  * One T-* label (usually T-enhancement or T-Defect)
+  * One T-* label (usually T-Enhancement or T-Defect)
   * One O-* label and the reasoning for it unless explicitly clear from previous comments
   * One S-* label for issues labelled T-Defect (optionally also for any other type of issue) and the reasoning for it unless explicitly clear from previous comments
   * X-*, A-* and any other labels as needed
