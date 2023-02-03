@@ -13,3 +13,9 @@ Thanks for the PR! However, there are some things that need fixing about it. We 
 
 We'd welcome a new PR after fixing these issues.
 ```
+
+# Failure to make requested changes
+
+```
+Thanks for your contribution. I'm going to close this for now as the changes requested haven't been made. If you're interested in continuing to work on this please let us know and we can reopen the pull request. Thanks!
+```
