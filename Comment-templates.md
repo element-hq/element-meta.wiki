@@ -1,13 +1,22 @@
 Here are some comment templates that you may wish to [add to your saved replies](https://docs.github.com/en/github/writing-on-github/working-with-saved-replies/about-saved-replies).
 
 ## Duplicate
+
+1. Comment:
+
 ```
 Thank you for your report.
 
 It seems you're not the only one to have come across this bug, as it's been reported previously. I'm going to close this issue now so we can focus on the older issue. Please watch, vote or comment on that issue if there is any additional information you can provide.
+```
 
+2. Close as not planned with comment:
+
+```
 Duplicate of #???
 ```
+
+:information_source: GitHub requires that `Duplicate of…` is the only text in a comment in order to recognise it as a duplicate.
 
 ## Fill template
 ```
