@@ -22,7 +22,7 @@ Triagers perform an initial assessment to determine what type(s) of review a req
 As almost every pull request includes code contributions, most requests are reviewed technically. Each platform has individual guidelines for code contributions:
 
 
-* [Web & Desktop](https://github.com/matrix-org/matrix-js-sdk/blob/develop/CONTRIBUTING.md)
+* [Web & Desktop](https://github.com/vector-im/element-web/blob/develop/CONTRIBUTING.md)
 * [Android](https://github.com/vector-im/element-android/blob/develop/CONTRIBUTING.md)
 * [iOS](https://github.com/vector-im/element-ios/blob/develop/CONTRIBUTING.md)
 
