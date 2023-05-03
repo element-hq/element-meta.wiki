@@ -54,18 +54,19 @@ Thank you for opening an issue. Unfortunately I wasn’t able to reproduce it. I
 
 ## Enclose code in triple backticks
 
+`````
 Please use three backticks to enclose big blocks of log output or source code, e.g. 
 
-`````
+````
 ```
 blah
 example
 foo
 ```
-`````
+````
 
 rather than pasting it directly into a text field.
-
+`````
 ## Synapse: don't mess about with your database
 
 ```
