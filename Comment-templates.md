@@ -100,3 +100,11 @@ We'd welcome a new PR after fixing these issues.
 ```
 Thanks for your contribution. I'm going to close this for now as the changes requested haven't been made. If you're interested in continuing to work on this please let us know and we can reopen the pull request. Thanks!
 ```
+
+## Sign-off needs legally identifiable name
+
+Many thanks for this pull request. Unfortunately we're not able to accept this [sign-off](https://matrix-org.github.io/synapse/latest/development/contributing_guide.html#sign-off) as is, because it doesn't include a legally identifiable name. Please either 
+
+- update/recreate the sign-off with a legally identifiable name,
+- [submit a sign-off privately](https://matrix-org.github.io/synapse/latest/development/contributing_guide.html#private-sign-off) to Matrix.org with a legally identifiable name, or
+- close the pull request.
