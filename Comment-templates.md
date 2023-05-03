@@ -52,6 +52,26 @@ Hi, I'm going to close this issue for now as there is not enough info here for u
 Thank you for opening an issue. Unfortunately I wasn’t able to reproduce it. If you keep experiencing this defect, please update your description with steps/screenshots/video/more details and add a comment with @<your own username> to let me know that it’s ready to be reopened.
 ```
 
+## Enclose code in triple backticks
+
+Please use three backticks to enclose big blocks of log output or source code, e.g. 
+
+`````
+```
+blah
+example
+foo
+```
+`````
+
+rather than pasting it directly into a text field.
+
+## Synapse: don't mess about with your database
+
+```
+You should **NOT** manually make edits to the Synapse database at all. Doing so without knowing what you're doing is _highly unsafe_ and we cannot support anyone who has done so without our guidance.
+```
+
 # PR comments
 
 The following are specific to reviews on pull requests:
