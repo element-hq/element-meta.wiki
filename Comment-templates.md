@@ -79,6 +79,12 @@ You should **NOT** manually make edits to the Synapse database at all. Doing so 
 Your best bet is to use the [Delete room admin API](https://matrix-org.github.io/synapse/latest/admin_api/rooms.html#version-2-new-version) with `"purge": true` and `"block": false` to remove your server from any problematic rooms, then try to rejoin them. (Ask in the [Synapse Admins room](https://matrix.to/#/#synapse:matrix.org) if you need assistance using the admin API.) If the problem persists after doing so, please raise a new issue.
 ```
 
+## Synapse: no support requests on GitHub please
+
+```
+We're using Github's issue tracker for bug reports and feature requests. For this kind of support request, please ask in the [Synapse Admins](https://matrix.to/#/#synapse:matrix.org) room. If your homeserver is inoperable at the moment, you can sign up for an account on the Matrix.org homeserver in order to reach the support room.
+```
+
 # PR comments
 
 The following are specific to reviews on pull requests:
