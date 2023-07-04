@@ -51,7 +51,8 @@ Note that scores correspond to the impact of the label. Combinations with a scor
 
 | Labels    | Equivalent priority | What it means |
 | ----------- | ----------- | ----------- |
-| S‑Critical and O-Frequent<br />S‑Critical and O-Occasional<br />S‑Major and O-Frequent | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
+| S‑Critical and O-Frequent | P0        | These issues should be worked on as soon as we can |
+| S‑Critical and O-Occasional<br />S‑Major and O-Frequent | P1        | These issues should be worked on in this sprint or next sprint. If the backlog of issues is too long, we should reevaluate why the bugs are not caught earlier. |
 | S‑Critical and O-Uncommon<br />S‑Major and O-Occasional<br />S‑Minor and O-Frequent     | P2        | When all the highest priority issues are done, this is the next set to tackle. Ideally we should be fixing a few issues from this group every week. |
 | S‑Major and O‑Uncommon<br />S‑Minor and O-Occasional<br />S‑Tolerable and O-Frequent    | P3        | These issues are wishful thinking for now. We hope to get to them one day, but they are low priority. There are likely to be some good new contributor issues in here. |
 | S‑Minor and O‑Uncommon<br />S‑Tolerable&nbsp;and&nbsp;O‑Occasional<br />S‑Minor and O‑Uncommon     | P4 and P5 | These issues are unlikely to be actively looked at by the webapp team, but may be picked up by community.|
