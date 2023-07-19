@@ -116,3 +116,9 @@ Many thanks for this pull request. Unfortunately we're not able to accept this [
 - [submit a sign-off privately](https://matrix-org.github.io/synapse/latest/development/contributing_guide.html#private-sign-off) to Matrix.org with a legally identifiable name, or
 - close the pull request.
 ```
+
+## Spec contribution needs changelog and sign-off
+
+```
+Thank you for your contribution. Please take a look at the [contributing guide](https://github.com/matrix-org/matrix-spec/blob/main/CONTRIBUTING.rst), particularly with respect to [changelog entries](https://github.com/matrix-org/matrix-spec/blob/main/CONTRIBUTING.rst#adding-to-the-changelog) and [sign-off](https://github.com/matrix-org/matrix-spec/blob/main/CONTRIBUTING.rst#sign-off).
+```
