@@ -99,24 +99,24 @@ If you are triaging platform defects,
 * If the defect is blocked by a fix in another repository, keep the issue as a tracker issue in the platform issue tracker, label it with `X-Blocked` and link to the blocker issue.
 Bug or enhancement request in a specific platform, depends on fix in another repo -> tracker issue in platform bug tracker which references blocker, labelled X-Blocked
 
-## Triaging enhancements (draft)
+## Triaging enhancements
 
-*Developing...*
+Issues presenting new ideas, concepts, and changes are regarded as enhancements, mirroring our [review process](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements).  When suggesting an enhancement, it's important to remember:
 
-Issues suggesting improvements to existing functionality are triaged as enhancements, mirroring our [review process](https://github.com/vector-im/element-meta/wiki/Review-process#contributing-enhancements). When suggesting an enhancement, it's important to remember:
+1. **Enhancements are just ideas**: Issue trackers are a great place to file issues and foster discussion, but ideas usually come with non-obvious tradeoffs which may need to be considered when making changes.
+2. **As contributors, we aren't our users**: Even though we all use Element, anyone engaging with online issue trackers is both blessed and cursed with technical and domain knowledge. We need to consider our own biases and individual subjectivities.
+3. **We are constantly aiming to reduce debt**: As a product with a rich technical legacy, we have a lot of debt in both usability and product thinking. We triage enhancements with a view to be net reducing debt.
 
-1. **Enhancements are just ideas:** Issue trackers are a great place to file issues and foster discussion, but ideas usually come with non-obvious tradeoffs which may need to be considered when making changes. 
-2. **As contributors, we aren't our users:** Even though we all use Element, anyone engaging with online issue trackers is both blessed and cursed with technical and domain knowledge. We need to consider our own biases and individual subjectivities.
-3. **We are constantly aiming to reduce debt:** As a product with a rich technical legacy, we have a lot of debt in both usability and product thinking. We triage enhancements with a view to be net reducing debt.
 
-As we have thousands of open issues and hundreds of open enhancements, we're experimenting with triaging and prioritising based on confidence in things like:
+As we have thousands of open issues and hundreds of open enhancements. We would like to keep our issue backlog tracktable so we're now ensuring that only well defined, clear and actionable defects or tasks are filed as issues. Enhancement and feature requests are moved into discussions on GitHub as those are better suited to conversations and this gives a better forum to discuss multiple axes:
 
-- **Impact:** Is the core problem important enough to be solved? Does the proposed enhancement solve it?
-- **Reach:** Is the enhancement universally useful? Does it avoid individual subjectivity?
-- **Alternatives:** Can the same goal be achieved through an acceptable or existing alternative?
-- **Viability & feasibility:** Is it aligned with our long term goals? Is this something we'd be happy to support and carry forward?
+- **Impact**: Is the core problem important enough to be solved? Does the proposed enhancement solve it?
+- **Reach**: Is the enhancement universally useful? Does it avoid individual subjectivity?
+- **Alternatives**: Can the same goal be achieved through an acceptable, or existing alternative?
+- **Viability & feasibility**: Is it aligned with long term goals? Is the solution well documented (in thinking, and design specifications) for us to maintain it over time?
 
-We're currently experimenting with using `z-confidence-low`, `z-confidence-medium` & `z-confidence-high` labels to better organise open enhancements and suggestions.
+
+We highly encourage mature discussions for enhancements before writing code or making pull requests, to avoid them being rejected after the fact.
 
 ## Triaging features (draft)
 
