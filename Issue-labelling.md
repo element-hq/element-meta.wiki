@@ -12,16 +12,31 @@ We strive to completely cover all applicable issues with these core labels:
      Refactoring, enabling or disabling functionality, other engineering tasks ([web/desktop](https://github.com/vector-im/element-web/labels/T-Task))
    * __T-Other:__ Questions, user support, anything else ([web/desktop](https://github.com/vector-im/element-web/labels/T-Other))
 
-2. __Severity__ — Only issues labelled `T-Defect` are also assigned a severity:
+2. __Severity__ — Only issues labelled `T-Defect` are also assigned a severity, examples are provided for these (based off [usability standards](https://www.nngroup.com/articles/ten-usability-heuristics/)):
    * __S-Critical:__
      Prevents work, causes data loss and/or has no workaround ([web/desktop](https://github.com/vector-im/element-web/labels/S-Critical))
+     * Example:
+       * Users cannot fulfil a simple task
    * __S-Major:__
-     Severely degrades major functionality or product features, with no satisfactory
-     workaround ([web/desktop](https://github.com/vector-im/element-web/labels/S-Major))
+     Severely degrades major functionality or experience of the product, with no satisfactory workaround ([web/desktop](https://github.com/vector-im/element-web/labels/S-Major))
+     * Examples:
+       * Users aren’t in control and feel stuck (no emergency exits)
+       * UI is not accessible ([guidelines](https://www.w3.org/TR/WCAG21/))
+       * Users aren’t in control and feel stuck (no emergency exits)
+       * Error prevention does not exist
    * __S-Minor:__
      Impairs non-critical functionality or suitable workarounds exist ([web/desktop](https://github.com/vector-im/element-web/labels/S-Minor))
+     * Examples:
+       * No visual consistency or symmetry
+       * Information is not structured to fulfil users’ primary goals
+       * Lack of visual feedback on system status (i.e: loading status)
+       * Language is not clear or inconsistent
+       * Cognitive load is heavy
    * __S-Tolerable:__
      Low/no impact on users ([web/desktop](https://github.com/vector-im/element-web/labels/S-Tolerable))
+     * Examples:
+       * Lack of Flexibility (personalisation, shortcuts and customisation)
+       * Help & documentation is not easily accessible
 
 3. __Occurrence__ — All issues labelled `T-Defect` are also assigned a prevalence:
    * __O-Frequent:__ Affects or can be seen by most users regularly or impacts most users' first experience ([web/desktop](https://github.com/vector-im/element-web/labels/O-Frequent))
