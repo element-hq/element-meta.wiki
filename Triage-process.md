@@ -82,6 +82,9 @@ This part cannot be automated easily so will continue to be done manually for no
 * [If the issue is open and still in follow up column, automation will move issue to candidate for closing if there is no comment for two weeks, or to incoming if there is a comment within two weeks]
 * If the issue is blocking on more information, then close it with a “Thank you for opening an issue. Unfortunately I wasn’t able to reproduce it. If you keep experiencing this defect, please update your description with steps/screenshots/video/more details and add a comment with `@<your own username>` to let me know that it’s ready to be reopened.” message.
 * If the issue is not blocking on more information, then move it to triaged column.
+* For triagers working on element web/deskop please size issues in the Triage column.
+    - Estimate the time it would take to fix the issue.
+    - If the issue is not for the Element Web Team or if it will take **> 1 day** to fix remove it from the project, **else** move it to the `Sized for maintainer` Column.
 
 See [comment templates for more details](https://github.com/vector-im/element-meta/wiki/comment-templates)
 
